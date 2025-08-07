@@ -1,0 +1,61 @@
+public class DataTemanXR5 {public static void main(String[] args) {
+    System.out.println("Muhammad Helmi Naufal");
+    System.out.println("SMP DARUSAADAH");
+    System.out.println("MALANG,SAWOJAJAR");
+    System.out.println("Bersepeda");
+    System.out.println("ProGammer");
+    System.out.println("15");
+    System.out.println("======================");
+    System.out.println("Athalla Faruq Sahrizal");
+    System.out.println("SMPN 21 MALANG");
+    System.out.println("MALANG,SAWOJAJAR");
+    System.out.println("Basis");
+    System.out.println("Financial Freedom");
+    System.out.println("15");
+    System.out.println("======================");
+    System.out.println("Dwi Mahameru K");
+    System.out.println("SMPN 8 MALANG");
+    System.out.println("MALANG");
+    System.out.println("Bermain Basket DAN Game");
+    System.out.println("ProGammer Atau TNI ");
+    System.out.println("16");
+    System.out.println("======================");
+    System.out.println("Deandra Kevinn Krisnawan");
+    System.out.println("SMPK Frateran Celaket 21");
+    System.out.println("Pondok Blimbing Indah, Malang");
+    System.out.println("Badminton");
+    System.out.println("Software Enginer");
+    System.out.println("16");
+    System.out.println("======================");
+    System.out.println("Azzam Ar Rasyid Putera Diyu Pratama");
+    System.out.println("MTSN 3 JOMBANG");
+    System.out.println("JOMBANG,PETERONGAN");
+    System.out.println("Mengaji Dan Menulis Novel");
+    System.out.println("ProGammer Atau Sutradara");
+    System.out.println("15");
+    System.out.println("=====================");
+    System.out.println("Bintang Ardita Gandhy");
+    System.out.println("SMPN 2 TULUNGAGUNG");
+    System.out.println("Tulungagung Perum puri permata blok A30");
+    System.out.println("Gym");
+    System.out.println("Msinis");
+    System.out.println("16 Tahun");
+    System.out.println("======================");
+    System.out.println("ihsan maulidi rahman");
+    System.out.println("MTSN 1 PAMEKASAN");
+    System.out.println("MADURA PAMEKASAN");
+    System.out.println("FUTSAL");
+    System.out.println("PROGRRAMER HANDAL");
+    System.out.println("15 tahun");
+    System.out.println("======================");
+    System.out.println("Raiffan Dava Hariansyah");
+    System.out.println("SMPN 7 Malang");
+    System.out.println("mergosono, malang");
+    System.out.println("main game");
+    System.out.println("freelance");
+    System.out.println("16 tahun");
+    System.out.println("======================");
+
+}
+
+}
